@@ -1,8 +1,8 @@
 # Cakra Low-Vol Momentum — predicted-crypto-race-02
 
-![make.fun bounty](https://make.fun/badge/predicted-crypto-race-02.svg)
-![rank](https://make.fun/badge/predicted-crypto-race-02/karmilanerila/cakra-low-vol-momentum/rank.svg)
-![reward](https://make.fun/badge/predicted-crypto-race-02/karmilanerila/cakra-low-vol-momentum/reward.svg)
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/karmilanerila/cakra-low-vol-momentum/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/karmilanerila/cakra-low-vol-momentum/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
 
 A low-volatility momentum bot for the predicted.gg crypto race
 (`predicted-crypto-race-02` on make.fun). The race is scored with
